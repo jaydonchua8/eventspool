@@ -1,0 +1,40 @@
+{
+ "fault_injection": {
+  "naive": {
+   "confirmed": 343563,
+   "lost": 16514,
+   "dup": 43274,
+   "disorder": 1000,
+   "crashes": 7884,
+   "bad": 1000,
+   "trials": 1000
+  },
+  "spool_ship_all": {
+   "confirmed": 338585,
+   "lost": 15288,
+   "dup": 0,
+   "disorder": 0,
+   "crashes": 7880,
+   "bad": 984,
+   "trials": 1000
+  },
+  "spool": {
+   "confirmed": 338323,
+   "lost": 0,
+   "dup": 0,
+   "disorder": 0,
+   "crashes": 7939,
+   "bad": 0,
+   "trials": 1000
+  }
+ },
+ "throughput": {
+  "append_sync_every_1": 265,
+  "append_sync_every_64": 51427,
+  "append_sync_every_1024": 798358,
+  "upload_and_ingest": 777411,
+  "recovery_ms": 9.31,
+  "recovery_segment_bytes": 622224,
+  "payload_bytes": 71
+ }
+}
